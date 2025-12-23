@@ -28,7 +28,7 @@ export default function TopNavbar() {
       </div>
 
       {/* ================= MAIN NAVBAR ================= */}
-      <div className="bg-teal-800 text-white px-6 py-3 flex items-center gap-6">
+      <div className="bg-[#27314B] text-white px-6 py-3 flex items-center gap-6">
         {navbarMenus.map((menu, index) => {
           const Icon = menu.icon; // Get the icon component reference
 

@@ -14,3 +14,9 @@ body {
 body {
   @apply bg-gray-100;
 }
+@layer components {
+  .input {
+    @apply border border-gray-300 rounded-md px-4 py-2 w-full
+           focus:outline-none focus:ring-1 focus:ring-[#27314B];
+  }
+}

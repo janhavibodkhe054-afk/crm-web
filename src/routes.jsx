@@ -14,6 +14,8 @@ import PaymentList from "./components/pages/payments/PaymentList";
 import CategoryList from "./components/pages/masters/category/CategoryList";
 import ClientList from "./components/pages/masters/client/ClientList";
 import UserList from "./components/pages/masters/user/UserList";
+import AddEnquiry from "./components/pages/enquiries/AddEnquiry";
+
 
 
 
@@ -23,10 +25,12 @@ export default function RoutesConfig() {
     <Routes>
       {/* Default */}
       <Route path="/" element={<Navigate to="/dashboard" />} />
+      
 
       {/* Main */}
       <Route path="/dashboard" element={<Dashboard />} />
       <Route path="/enquiries" element={<EnquiryList />} />
+      <Route path="/enquiries" element={<AddEnquiry />} />
       <Route path="/orders" element={<OrderList />} />
       <Route path="/tasks" element={<TaskList />} />
       <Route path="/inventory" element={<InventoryList />} />
